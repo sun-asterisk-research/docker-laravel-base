@@ -14,4 +14,4 @@ platforms:
 
 exact_tags_only: true
 dockerhub_push: false
-base_image_sha256: 52414238eb01bf163d0df29bb7c10adb04559a89cdd9242c8794c35defe7e998
+base_image_sha256: ea1389975fc932b595f6c18490aea21a77152553ad71740215b37264bd876815
