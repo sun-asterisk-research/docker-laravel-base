@@ -1,6 +1,6 @@
 # NOTE: This file was generated via generate.sh. Don't edit it directly
 
-FROM ghcr.io/sun-asterisk-research/php:7.4.33-nginx-alpine3.16@sha256:ccd57c94a1ec0734f926ce55550c528cfabaa4f467a629e77974e61673d32061
+FROM ghcr.io/sun-asterisk-research/php:7.4.33-nginx-alpine3.16@sha256:d95598b8fc988793590adbe88199c8cb2d92a3536487419e61fd9779f63b2581
 
 COPY rootfs /
 
